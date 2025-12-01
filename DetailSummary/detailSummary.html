@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minimal Accordion</title>
+    <link rel="stylesheet" href="detailSummary.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Knowledge Base</h1>
+      <p class="subtitle">Everything you need to know</p>
+
+      <div class="accordion">
+        <details>
+          <summary>
+            What makes this different from traditional accordions?
+          </summary>
+          <div class="answer">
+            <span class="tag">HTML Native</span>
+            <p>
+              Traditional accordions require JavaScript libraries, state
+              management, and complex event handlers. The
+              <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> tags
+              provide all the functionality natively in the browser.
+            </p>
+            <p>
+              This means <strong>zero JavaScript dependencies</strong>, faster
+              load times, and better accessibility out of the box.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How does browser support look?</summary>
+          <div class="answer">
+            <span class="tag">Widely Supported</span>
+            <p>
+              Support is excellent across all modern browsers including Chrome,
+              Firefox, Safari, and Edge. Mobile support is also comprehensive on
+              both iOS and Android devices.
+            </p>
+            <p>
+              These elements have been supported since 2020, making them safe to
+              use in production without polyfills.
+            </p>
+          </div>
+        </details>
+
+        <details open>
+          <summary>Can I control the default state?</summary>
+          <div class="answer">
+            <span class="tag">Example</span>
+            <p>
+              Yes! Adding the <code>open</code> attribute makes any section
+              expanded by default. This section demonstrates that feature.
+            </p>
+            <p>
+              You can dynamically add or remove this attribute with JavaScript
+              to programmatically control the accordion state if needed.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What about animations and styling?</summary>
+          <div class="answer">
+            <span class="tag">Fully Customizable</span>
+            <p>
+              You have <strong>complete control</strong> over the appearance
+              using CSS. You can style the summary, the content, add
+              transitions, animations, and even create completely custom
+              disclosure indicators.
+            </p>
+            <p>
+              The <code>[open]</code> attribute selector lets you apply
+              different styles based on the expanded/collapsed state.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Is it accessible for all users?</summary>
+          <div class="answer">
+            <span class="tag">A11Y Built-in</span>
+            <p>
+              These elements are <strong>semantically correct</strong> and fully
+              accessible. Screen readers automatically announce them as
+              expandable regions and communicate their state to users.
+            </p>
+            <p>
+              Keyboard navigation works perfectly - users can tab to each
+              summary and press Enter or Space to toggle the content. No
+              additional ARIA attributes needed.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>What are the best use cases?</summary>
+          <div class="answer">
+            <span class="tag">Versatile</span>
+            <p>
+              Perfect for FAQs, product specs, documentation, settings panels,
+              filters, mobile menus, and any situation where you need
+              progressive disclosure of content.
+            </p>
+            <p>
+              They work especially well when you want to
+              <strong>reduce initial cognitive load</strong> by hiding secondary
+              information until users explicitly request it.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do I need JavaScript at all?</summary>
+          <div class="answer">
+            <span class="tag">Optional</span>
+            <p>
+              Nope! The core functionality works with pure HTML. However, you
+              might add JavaScript if you want custom behaviors like:
+            </p>
+            <p>
+              • Closing other sections when one opens (true accordion
+              behavior)<br />
+              • Analytics tracking<br />
+              • Programmatic control<br />
+              • Custom animations beyond CSS capabilities
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </body>
+</html>
